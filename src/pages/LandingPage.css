@@ -1,0 +1,104 @@
+.landing-new {
+    background-color: #fcfcfc;
+    color: #1a1a1a;
+}
+
+.hero-new {
+    padding: 100px 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.why-box {
+    background-color: #ffffff;
+    line-height: 1.8;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step-box, .feature-card {
+    transition: transform 0.3s ease;
+}
+
+.step-box:hover, .feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.footer-cta {
+    background-color: #2563eb; /* اللون الأزرق في الصورة */
+    border-radius: 0;
+}
+
+.btn-dark {
+    background-color: #000;
+    border: none;
+}
+
+.btn-dark:hover {
+    background-color: #222;
+}
+/* تنسيقات كروت الفوائد */
+.benefit-card {
+    background-color: #ffffff;
+    border-radius: 16px; /* حواف دائرية مثل الصورة */
+    transition: transform 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+}
+
+.icon-wrap {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ألوان الخلفيات للأيقونات (هادئة جداً كما في الصورة) */
+.bg-blue-subtle { background-color: #eef2ff; }
+.bg-green-subtle { background-color: #f0fdf4; }
+.bg-yellow-subtle { background-color: #fffbeb; }
+
+/* تأكد من أن الـ container لديه مساحة كافية */
+.container {
+    max-width: 1140px;
+}
+/* تنسيقات الخطوات الجديدة */
+.icon-circle-small {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.icon-circle-small:hover {
+    transform: scale(1.1);
+}
+
+.extra-small {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    max-width: 180px;
+    margin: 0 auto;
+}
+
+/* ألوان الخلفيات الهادئة */
+.bg-blue-subtle { background-color: #eff6ff; }
+.bg-green-subtle { background-color: #f0fdf4; }
+.bg-indigo-subtle { background-color: #eef2ff; }
+.bg-orange-subtle { background-color: #fffbeb; }
+
+/* لون أيقونة Connect (Indigo) */
+.text-indigo { color: #4f46e5; }
